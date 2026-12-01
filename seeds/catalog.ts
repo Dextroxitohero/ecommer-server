@@ -115,127 +115,127 @@ interface CategoryTemplate {
 
 const CATEGORY_TEMPLATES: CategoryTemplate[] = [
   {
-    name: 'Calzado',
-    slug: 'calzado',
-    code: 'CAL',
+    name: 'Footwear',
+    slug: 'footwear',
+    code: 'FTW',
     isActive: true,
-    types: ['Tenis', 'Botas', 'Sandalias', 'Mocasines', 'Tenis de correr'],
-    sizes: ['23', '24', '25', '26', '27', '28', '29'],
+    types: ['Sneakers', 'Boots', 'Sandals', 'Loafers', 'Running Shoes'],
+    sizes: ['6', '7', '8', '9', '10', '11', '12'],
     priceRange: [799, 2499],
-    material: ['piel', 'lona', 'gamuza', 'malla transpirable'],
+    material: ['leather', 'canvas', 'suede', 'breathable mesh'],
   },
   {
-    name: 'Camisetas y tops',
-    slug: 'camisetas-y-tops',
-    code: 'CAM',
+    name: 'Tops & T-shirts',
+    slug: 'tops-and-t-shirts',
+    code: 'TOP',
     isActive: true,
-    types: ['Camiseta', 'Blusa', 'Polo', 'Top'],
+    types: ['T-shirt', 'Blouse', 'Polo', 'Tank Top'],
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
     priceRange: [249, 899],
-    material: ['algodón orgánico', 'lino', 'modal', 'algodón pima'],
+    material: ['organic cotton', 'linen', 'modal', 'pima cotton'],
   },
   {
-    name: 'Pantalones',
-    slug: 'pantalones',
-    code: 'PAN',
+    name: 'Pants',
+    slug: 'pants',
+    code: 'PNT',
     isActive: true,
-    types: ['Jeans', 'Pantalón chino', 'Jogger', 'Pantalón de lino'],
+    types: ['Jeans', 'Chinos', 'Joggers', 'Linen Pants'],
     sizes: ['28', '30', '32', '34', '36'],
     priceRange: [499, 1499],
-    material: ['mezclilla', 'gabardina', 'algodón', 'lino'],
+    material: ['denim', 'gabardine', 'cotton', 'linen'],
   },
   {
-    name: 'Vestidos y faldas',
-    slug: 'vestidos-y-faldas',
-    code: 'VES',
+    name: 'Dresses & Skirts',
+    slug: 'dresses-and-skirts',
+    code: 'DRS',
     isActive: true,
-    types: ['Vestido midi', 'Vestido largo', 'Vestido camisero', 'Falda plisada'],
+    types: ['Midi Dress', 'Maxi Dress', 'Shirt Dress', 'Pleated Skirt'],
     sizes: ['XS', 'S', 'M', 'L'],
     priceRange: [699, 1999],
-    material: ['viscosa', 'satén', 'algodón', 'crepé'],
+    material: ['viscose', 'satin', 'cotton', 'crepe'],
   },
   {
-    name: 'Chamarras y abrigos',
-    slug: 'chamarras-y-abrigos',
-    code: 'CHA',
+    name: 'Jackets & Coats',
+    slug: 'jackets-and-coats',
+    code: 'JKT',
     isActive: true,
-    types: ['Chamarra de mezclilla', 'Abrigo de lana', 'Rompevientos', 'Chaleco acolchado'],
+    types: ['Denim Jacket', 'Wool Coat', 'Windbreaker', 'Puffer Vest'],
     sizes: ['S', 'M', 'L', 'XL'],
     priceRange: [999, 3499],
-    material: ['mezclilla', 'lana', 'nylon reciclado', 'pana'],
+    material: ['denim', 'wool', 'recycled nylon', 'corduroy'],
   },
   {
-    name: 'Bolsos y mochilas',
-    slug: 'bolsos-y-mochilas',
-    code: 'BOL',
+    name: 'Bags & Backpacks',
+    slug: 'bags-and-backpacks',
+    code: 'BAG',
     isActive: true,
-    types: ['Mochila', 'Bolso tote', 'Bandolera', 'Cartera'],
+    types: ['Backpack', 'Tote Bag', 'Crossbody Bag', 'Wallet'],
     sizes: null,
     priceRange: [399, 2499],
-    material: ['piel', 'lona encerada', 'nylon', 'piel vegana'],
+    material: ['leather', 'waxed canvas', 'nylon', 'vegan leather'],
   },
   {
-    name: 'Accesorios',
-    slug: 'accesorios',
+    name: 'Accessories',
+    slug: 'accessories',
     code: 'ACC',
     isActive: true,
-    types: ['Gorra', 'Cinturón', 'Lentes de sol', 'Bufanda'],
+    types: ['Cap', 'Belt', 'Sunglasses', 'Scarf'],
     sizes: null,
     priceRange: [199, 999],
-    material: ['algodón', 'piel', 'acetato', 'lana merino'],
+    material: ['cotton', 'leather', 'acetate', 'merino wool'],
   },
   {
     // Inactive category: its products are never public (draft/archived only).
-    name: 'Joyería',
-    slug: 'joyeria',
-    code: 'JOY',
+    name: 'Jewelry',
+    slug: 'jewelry',
+    code: 'JWL',
     isActive: false,
-    types: ['Collar', 'Aretes', 'Pulsera'],
+    types: ['Necklace', 'Earrings', 'Bracelet'],
     sizes: null,
     priceRange: [299, 1299],
-    material: ['plata', 'acero', 'latón'],
+    material: ['silver', 'steel', 'brass'],
   },
 ];
 
 const BRAND_TEMPLATES: { name: string; isActive: boolean }[] = [
-  { name: 'Alba Norte', isActive: true },
-  { name: 'Cobre Lab', isActive: true },
-  { name: 'Duna Studio', isActive: true },
-  { name: 'Ferro & Lino', isActive: true },
+  { name: 'North Dawn', isActive: true },
+  { name: 'Copper Lab', isActive: true },
+  { name: 'Dune Studio', isActive: true },
+  { name: 'Iron & Linen', isActive: true },
   { name: 'Kauri Wear', isActive: true },
-  { name: 'Marea Urbana', isActive: true },
-  { name: 'Olmo Taller', isActive: true },
-  { name: 'Prisma Sur', isActive: true },
-  { name: 'Tierra Alta', isActive: true },
-  { name: 'Vértice Nueve', isActive: false },
+  { name: 'Urban Tide', isActive: true },
+  { name: 'Elm Workshop', isActive: true },
+  { name: 'South Prism', isActive: true },
+  { name: 'Highland Goods', isActive: true },
+  { name: 'Vertex Nine', isActive: false },
 ];
 
 const LINES = [
   'Aurora',
-  'Brisa',
-  'Cumbre',
+  'Breeze',
+  'Summit',
   'Delta',
   'Eclipse',
-  'Faro',
-  'Glaciar',
-  'Horizonte',
+  'Beacon',
+  'Glacier',
+  'Horizon',
   'Lumen',
-  'Nébula',
-  'Orilla',
+  'Nebula',
+  'Shore',
   'Sierra',
 ];
 
 const COLORS: { name: string; code: string }[] = [
-  { name: 'Negro', code: 'NEG' },
-  { name: 'Blanco', code: 'BLA' },
-  { name: 'Azul marino', code: 'AZM' },
+  { name: 'Black', code: 'BLK' },
+  { name: 'White', code: 'WHT' },
+  { name: 'Navy', code: 'NVY' },
   { name: 'Beige', code: 'BEI' },
-  { name: 'Gris', code: 'GRI' },
-  { name: 'Rojo', code: 'ROJ' },
-  { name: 'Verde olivo', code: 'VOL' },
-  { name: 'Café', code: 'CAF' },
-  { name: 'Rosa palo', code: 'ROS' },
-  { name: 'Terracota', code: 'TER' },
+  { name: 'Gray', code: 'GRY' },
+  { name: 'Red', code: 'RED' },
+  { name: 'Olive', code: 'OLV' },
+  { name: 'Brown', code: 'BRN' },
+  { name: 'Dusty Pink', code: 'PNK' },
+  { name: 'Terracotta', code: 'TER' },
 ];
 
 /** Images available per category (files must exist in the frontend, see image-manifest.json). */
@@ -293,7 +293,7 @@ export function buildDataset(profile: SeedProfile = 'base'): SeedDataset {
       const type = template.types[i % template.types.length] ?? template.types[0];
       const line = LINES[Math.floor(i / template.types.length) % LINES.length];
       const round = Math.floor(i / combos);
-      const name = `${type} ${line}${round > 0 ? ` ${round + 1}` : ''}`;
+      const name = `${line} ${type}${round > 0 ? ` ${round + 1}` : ''}`;
       const slug = slugify(`${name}-${template.code}`);
       const productId = stableUuid(`product:${slug}`);
 
@@ -311,9 +311,9 @@ export function buildDataset(profile: SeedProfile = 'base'): SeedDataset {
 
       const material = pick(rng, template.material);
       const description =
-        `${type} de la línea ${line}. Material principal: ${material}. ` +
-        `Diseño versátil para uso diario, con acabados cuidados y ajuste cómodo. ` +
-        `Producto de catálogo sintético para demostración.`;
+        `${type} from the ${line} line. Main material: ${material}. ` +
+        `Versatile everyday design with careful finishes and a comfortable fit. ` +
+        `Synthetic catalog product for demo purposes.`;
 
       const createdAt = new Date(BASE_TIME + globalIndex * 7 * HOUR).toISOString();
       products.push({
@@ -392,7 +392,7 @@ export function buildDataset(profile: SeedProfile = 'base'): SeedDataset {
             id: stableUuid(`image:${slug}:${position}`),
             productId,
             url,
-            alt: `${name} — vista ${position + 1}`,
+            alt: `${name} - view ${position + 1}`,
             position,
             createdAt,
           });
